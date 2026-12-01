@@ -1,2 +1,2 @@
 # Python_assignment1_760000101019
-Python Assignment 1
+Python Programming Assignment 2- Btech
